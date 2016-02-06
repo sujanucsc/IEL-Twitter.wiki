@@ -46,4 +46,5 @@ As shown, entity linking has best performance when we select the top 10 relation
 
 | Step        | Domain | Without ctx | With ctx |
 | ------------- |:-------------:| -----:| ------: |
-| 5  | 78.74 | 57.00 | 10 |
+| Candidate Selection  | Movie | 77.29% | 90.33% |
+|   | Book | 76.84% | 94.73% |
