@@ -48,3 +48,5 @@ As shown, entity linking has best performance when we select the top 10 relation
 | ------------- |:-------------:| -----:| ------: |
 | Candidate Selection  | Movie | 77.29% | 90.33% |
 |   | Book | 76.84% | 94.73% |
+| Disambiguation  | Movie | 51.7% | 60.97% |
+|   | Book | 50.00% | 61.05% |
