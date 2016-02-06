@@ -5,7 +5,7 @@ Over the years, Twitter has become one of the largest communication platforms pr
 
 
 
-## The impact to the candidate selection and disambiguation tasks by varying number of selected candidates for each mention (top-k).
+## The impact to the candidate selection and disambiguation tasks by varying number of selected candidates for each implicit entity mention (top-k).
 
 ### Movie Domain
 
