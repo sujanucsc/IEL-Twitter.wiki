@@ -1,6 +1,6 @@
-# Candidate Selection Accuracy by varying the top-k value.
+## The impact to the candidate selection and disambiguation by varying the top-k value.
 
-## Movie Domain
+### Movie Domain
 
 | top-k Value        | Candidate Selection Accuracy (%) | Disambiguation Accuracy (%) |
 | ------------- |:-------------:| -----:|
@@ -12,7 +12,7 @@
 | 30  | 90.82 | 60.86 |
 | 35  | 91.78 | 61.83 |
 
-## Book Domain
+### Book Domain
 
 | top-k Value        | Candidate Selection Accuracy (%) | Disambiguation Accuracy (%) |
 | ------------- |:-------------:| -----:|
