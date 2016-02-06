@@ -1,4 +1,4 @@
-## The impact to the candidate selection and disambiguation tasks by varying the top-k value.
+## The impact to the candidate selection and disambiguation tasks by varying number of selected candidates for each mention (top-k).
 
 ### Movie Domain
 
