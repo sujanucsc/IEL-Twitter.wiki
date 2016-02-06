@@ -24,7 +24,8 @@
 | 30  | 94.73 | 61.05 |
 | 35  | 94.73 | 61.05 |
 
-![](https://github.com/sujanucsc/IEL-Twitter/blob/master/images/candidate.jpg) ![](https://github.com/sujanucsc/IEL-Twitter/blob/master/images/disambiguation.jpg)
-
+![](https://github.com/sujanucsc/IEL-Twitter/blob/master/images/results-analysis-1.jpg)
 
 ## The impact to the implicit entity linking task by varying the number of relationships considered to build the factual knowledge component of the entity model.
+
+![](https://github.com/sujanucsc/IEL-Twitter/blob/master/images/results-analysis-2.jpg)
