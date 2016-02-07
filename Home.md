@@ -1,4 +1,4 @@
-# Implicit Entity Liking in Tweets   Supplemental Materials
+# Supplemental Material: Implicit Entity Liking in Tweets
 
 ##Abstract
 
