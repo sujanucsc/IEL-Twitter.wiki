@@ -56,16 +56,17 @@ As shown, entity linking has best performance when we select the top 10 relation
 |   | Book | 50.00% | 61.05% |
 
 ### Qualitative Evaluation
-| Reason for Error     | Example Tweets | 
-| ------------- |:-------------:| 
-| Lack of contextual knowledge of the entity  | https://twitter.com/El_flaco_swaq/status/502822642978521089 |
-|| https://twitter.com/catbirdswift/status/505634755262439424 |
-| Presence of novel entities | https://twitter.com/seangentille/status/502085367177424897 |
-|| https://twitter.com/moviesteem/status/502827524150534145 |
-| Cold start of entities and topics | https://twitter.com/RoomtoRead/status/497880200106221568 |
-|| https://twitter.com/topix_video/status/496404043430772737 |
-| Multiple implicit entities in the same tweet | https://twitter.com/CourtneyJeanZ/status/504854429950935040 |
-|| https://twitter.com/JennaScheiner/status/498606058295029762 |
+| Reason for Error     | Example Tweets |  Entity URI |
+| ------------- |:-------------:| ------------:
+| Lack of contextual knowledge of the entity  | https://twitter.com/El_flaco_swaq/status/502822642978521089 | http://dbpedia.org/resource/White_Bird_in_a_Blizzard |
+|| https://twitter.com/catbirdswift/status/505634755262439424 | http://dbpedia.org/resource/White_Bird_in_a_Blizzard |
+| Presence of novel entities | https://twitter.com/seangentille/status/502085367177424897 | http://dbpedia.org/resource/Deepwater_Horizon_(film) |
+|| https://twitter.com/moviesteem/status/502827524150534145 | http://dbpedia.org/resource/Deepwater_Horizon_(film) |
+| Cold start of entities and topics | https://twitter.com/RoomtoRead/status/497880200106221568 | http://dbpedia.org/resource/The_Ice_Dragon
+ |
+|| https://twitter.com/topix_video/status/496404043430772737 | http://dbpedia.org/resource/The_Ice_Dragon |
+| Multiple implicit entities in the same tweet | https://twitter.com/CourtneyJeanZ/status/504854429950935040 | http://dbpedia.org/resource/Divergent_(film), http://dbpedia.org/resource/The_Fault_in_Our_Stars_(film)| 
+|| https://twitter.com/JennaScheiner/status/498606058295029762 | http://dbpedia.org/resource/Divergent_(film), http://dbpedia.org/resource/The_Fault_in_Our_Stars_(film)| 
 
 
 ## Evaluation Data
