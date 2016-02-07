@@ -55,6 +55,11 @@ As shown, entity linking has best performance when we select the top 10 relation
 | Disambiguation  | Movie | 51.7% | 60.97% |
 |   | Book | 50.00% | 61.05% |
 
+### Qualitative Evaluation
+| Error Type      | Example Tweet | 
+| ------------- |:-------------:| 
+| lack of contextual knowledge of the entity  | https://twitter.com/El_flaco_swaq/status/502822642978521089 |
+
 
 ## Evaluation Data
 
