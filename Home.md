@@ -55,6 +55,8 @@ As shown, entity linking has best performance when we select the top 10 relation
 | Disambiguation  | Movie | 51.7% | 60.97% |
 |   | Book | 50.00% | 61.05% |
 
+The contextual knowledge component of the entity model helped to increase the accuracy of candidate selection step by 14% and 19% and accuracy of disambiguation step by 15% and 18% for movies and books, respectively.
+
 ### Qualitative Evaluation
 | Reason for Error     | Example Tweets |  
 | ------------- |:-------------:| 
