@@ -7,9 +7,11 @@ Over the years, Twitter has become one of the largest communication platforms pr
 </div>
 
 
-## The impact to the candidate selection and disambiguation tasks by varying number of selected candidates for each implicit entity mention (top-k).
+## Results
 
-### Movie Domain
+### The impact to the candidate selection and disambiguation tasks by varying number of selected candidates for each implicit entity mention (top-k).
+
+#### Movies Domain
 
 | top-k Value        | Candidate Selection Accuracy (%) | Disambiguation Accuracy (%) |
 | ------------- |:-------------:| -----:|
@@ -21,7 +23,7 @@ Over the years, Twitter has become one of the largest communication platforms pr
 | 30  | 90.82 | 60.86 |
 | 35  | 91.78 | 61.83 |
 
-### Book Domain
+#### Books Domain
 
 | top-k Value        | Candidate Selection Accuracy (%) | Disambiguation Accuracy (%) |
 | ------------- |:-------------:| -----:|
@@ -38,13 +40,13 @@ Over the years, Twitter has become one of the largest communication platforms pr
 As shown, increasing the top-k candidates increases the accuracy from 58.94% to 61.57% (books) and from 57% to 61.83% (movies) for K=5, 10, 15, 20, 25, 30, 35 with more significant increases in smaller K values and coming to a near plateau around K=20. The small dip exhibited in disambiguation graph after K=20 may be due to following reason. The candidates are selected based on the strength of the evidence calculated based on weighted content overlap between entity model and tweet. The time salience feature is not considered for candidate selection step. However, time salience is considered in disambiguation step. So with the increment of k, it is possible that new candidates were included with high time salience and they get ranked top due to their dominance in time salience value.
 
 
-## The impact to the implicit entity linking task by varying the number of relationships considered to build the factual knowledge component of the entity model.
+### The impact to the implicit entity linking task by varying the number of relationships considered to build the factual knowledge component of the entity model.
 
 ![](https://github.com/sujanucsc/IEL-Twitter/blob/master/images/results-analysis-2.jpg)
 
 As shown, entity linking has best performance when we select the top 10 relationships. It starts to have negative impact when adding more than 15 relationships. This is likely due to the inclusion of relatively irrelevant knowledge.  
 
-## Contribution of the contextual knowledge component of the entity model at each step.
+### Contribution of the contextual knowledge component of the entity model at each step.
 
 | Step        | Domain | Without ctx | With ctx |
 | ------------- |:-------------:| -----:| ------: |
@@ -52,3 +54,8 @@ As shown, entity linking has best performance when we select the top 10 relation
 |   | Book | 76.84% | 94.73% |
 | Disambiguation  | Movie | 51.7% | 60.97% |
 |   | Book | 50.00% | 61.05% |
+
+
+## Evaluation Data
+
+The dataset created for this work will be published here alongside the camera ready version of the paper.
