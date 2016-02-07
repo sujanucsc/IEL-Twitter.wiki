@@ -61,14 +61,14 @@ The contextual knowledge component of the entity model helped to increase the ac
 
 | Reason for Error     | Example Tweet IDs |  Entity |
 | ------------- |:-------------:| ------------:
-| Lack of contextual knowledge of the entity  | [502822642978521089](https://twitter.com/El_flaco_swaq/status/502822642978521089) | White Bird in a Blizzard (movie)|
-|| [505634755262439424](https://twitter.com/catbirdswift/status/505634755262439424) | White Bird in a Blizzard (movie) |
-| Presence of novel entities | [502085367177424897](https://twitter.com/seangentille/status/502085367177424897) | Deepwater Horizon (movie) |
-|| [502827524150534145](https://twitter.com/moviesteem/status/502827524150534145) | Deepwater Horizon (movie) |
-| Cold start of entities and topics | [497880200106221568](https://twitter.com/RoomtoRead/status/497880200106221568) | The Ice Dragon (book) |
-|| [496404043430772737](https://twitter.com/topix_video/status/496404043430772737) | The Ice Dragon (book) |
-| Multiple implicit entities in the same tweet | [504854429950935040](https://twitter.com/CourtneyJeanZ/status/504854429950935040) | Divergent (movie), The Fault in Our Stars (movie)| 
-|| [498606058295029762](https://twitter.com/JennaScheiner/status/498606058295029762) | Divergent (movie), The Fault in Our Stars (movie)|
+| Lack of contextual knowledge of the entity  | [502822642978521089](https://twitter.com/El_flaco_swaq/status/502822642978521089) | [White Bird in a Blizzard](http://dbpedia.org/resource/White_Bird_in_a_Blizzard) |
+|| [505634755262439424](https://twitter.com/catbirdswift/status/505634755262439424) | [White Bird in a Blizzard](http://dbpedia.org/resource/White_Bird_in_a_Blizzard) |
+| Presence of novel entities | [502085367177424897](https://twitter.com/seangentille/status/502085367177424897) | [Deepwater Horizon](http://dbpedia.org/resource/Deepwater_Horizon_(film)) |
+|| [502827524150534145](https://twitter.com/moviesteem/status/502827524150534145) | [Deepwater Horizon](http://dbpedia.org/resource/Deepwater_Horizon_(film)) |
+| Cold start of entities and topics | [497880200106221568](https://twitter.com/RoomtoRead/status/497880200106221568) | [The Ice Dragon](http://dbpedia.org/resource/The_Ice_Dragon) |
+|| [496404043430772737](https://twitter.com/topix_video/status/496404043430772737) | [The Ice Dragon](http://dbpedia.org/resource/The_Ice_Dragon) |
+| Multiple implicit entities in the same tweet | [504854429950935040](https://twitter.com/CourtneyJeanZ/status/504854429950935040) | [Divergent](http://dbpedia.org/resource/Divergent_(film)), [The Fault in Our Stars](http://dbpedia.org/resource/The_Fault_in_Our_Stars_(film))| 
+|| [498606058295029762](https://twitter.com/JennaScheiner/status/498606058295029762) | [Divergent](http://dbpedia.org/resource/Divergent_(film)), [The Fault in Our Stars](http://dbpedia.org/resource/The_Fault_in_Our_Stars_(film))|
 
 
 
