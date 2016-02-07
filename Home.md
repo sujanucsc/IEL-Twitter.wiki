@@ -59,7 +59,7 @@ The contextual knowledge component of the entity model helped to increase the ac
 
 ### Qualitative Evaluation
 
-| Reason for Error     | Example Tweet IDs |  Entity |
+| Reason for Error     | Example Tweets |  Entity |
 | ------------- |:-------------:| ------------:
 | Lack of contextual knowledge of the entity  | [502822642978521089](https://twitter.com/El_flaco_swaq/status/502822642978521089) | [White Bird in a Blizzard](http://dbpedia.org/resource/White_Bird_in_a_Blizzard) |
 || [505634755262439424](https://twitter.com/catbirdswift/status/505634755262439424) | [White Bird in a Blizzard](http://dbpedia.org/resource/White_Bird_in_a_Blizzard) |
