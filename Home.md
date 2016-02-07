@@ -56,7 +56,7 @@ As shown, entity linking has best performance when we select the top 10 relation
 |   | Book | 50.00% | 61.05% |
 
 ### Qualitative Evaluation
-| Reason for Error     | Example Tweet | 
+| Reason for Error     | Example Tweets | 
 | ------------- |:-------------:| 
 | Lack of contextual knowledge of the entity  | https://twitter.com/El_flaco_swaq/status/502822642978521089 |
 || https://twitter.com/catbirdswift/status/505634755262439424 |
