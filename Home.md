@@ -58,16 +58,16 @@ As shown, entity linking has best performance when we select the top 10 relation
 The contextual knowledge component of the entity model helped to increase the accuracy of candidate selection step by 14% and 19% and accuracy of disambiguation step by 15% and 18% for movies and books, respectively.
 
 ### Qualitative Evaluation
-| Reason for Error     | Example Tweets |  Entity |
+| Reason for Error     | Example Tweet IDs |  Entity |
 | ------------- |:-------------:| ------------:
-| Lack of contextual knowledge of the entity  | https://twitter.com/El_flaco_swaq/status/502822642978521089 | White Bird in a Blizzard (movie)|
-|| https://twitter.com/catbirdswift/status/505634755262439424 | White Bird in a Blizzard (movie) |
-| Presence of novel entities | https://twitter.com/seangentille/status/502085367177424897 | Deepwater Horizon (movie) |
-|| https://twitter.com/moviesteem/status/502827524150534145 | Deepwater Horizon (movie) |
-| Cold start of entities and topics | https://twitter.com/RoomtoRead/status/497880200106221568 | The Ice Dragon (book) |
-|| https://twitter.com/topix_video/status/496404043430772737 | The Ice Dragon (book) |
-| Multiple implicit entities in the same tweet | https://twitter.com/CourtneyJeanZ/status/504854429950935040 | Divergent (movie), The Fault in Our Stars (movie)| 
-|| https://twitter.com/JennaScheiner/status/498606058295029762 | Divergent (movie), The Fault in Our Stars (movie)|
+| Lack of contextual knowledge of the entity  | 502822642978521089 | White Bird in a Blizzard (movie)|
+|| 505634755262439424 | White Bird in a Blizzard (movie) |
+| Presence of novel entities | 502085367177424897 | Deepwater Horizon (movie) |
+|| 502827524150534145 | Deepwater Horizon (movie) |
+| Cold start of entities and topics | 497880200106221568 | The Ice Dragon (book) |
+|| 496404043430772737 | The Ice Dragon (book) |
+| Multiple implicit entities in the same tweet | 504854429950935040 | Divergent (movie), The Fault in Our Stars (movie)| 
+|| 498606058295029762 | Divergent (movie), The Fault in Our Stars (movie)|
 
 
 
