@@ -42,7 +42,7 @@ As shown, increasing the top-k candidates increases the accuracy from 58.94% to 
 
 ![](https://github.com/sujanucsc/IEL-Twitter/blob/master/images/results-analysis-2.jpg)
 
-As shown, entity linking has best performance when we select the top 10 relationships. It starts to have negative impact when adding more than 15 relationships. This is due to the inclusion of relatively irrelevant knowledge.  
+As shown, entity linking has best performance when we select the top 10 relationships. It starts to have negative impact when adding more than 15 relationships. This is likely due to the inclusion of relatively irrelevant knowledge.  
 
 ## Contribution of the contextual knowledge component of the entity model at each step.
 
