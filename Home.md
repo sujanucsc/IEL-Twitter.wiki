@@ -56,9 +56,16 @@ As shown, entity linking has best performance when we select the top 10 relation
 |   | Book | 50.00% | 61.05% |
 
 ### Qualitative Evaluation
-| Error Type      | Example Tweet | 
+| Reason for Error     | Example Tweet | 
 | ------------- |:-------------:| 
-| lack of contextual knowledge of the entity  | https://twitter.com/El_flaco_swaq/status/502822642978521089 |
+| Lack of contextual knowledge of the entity  | https://twitter.com/El_flaco_swaq/status/502822642978521089 |
+|| https://twitter.com/catbirdswift/status/505634755262439424 |
+| Presence of novel entities | https://twitter.com/seangentille/status/502085367177424897 |
+|| https://twitter.com/moviesteem/status/502827524150534145 |
+| Cold start of entities and topics | https://twitter.com/RoomtoRead/status/497880200106221568 |
+|| https://twitter.com/topix_video/status/496404043430772737 |
+| Multiple implicit entities in the same tweet | https://twitter.com/CourtneyJeanZ/status/504854429950935040 |
+|| https://twitter.com/JennaScheiner/status/498606058295029762 |
 
 
 ## Evaluation Data
