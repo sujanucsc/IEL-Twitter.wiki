@@ -1,12 +1,12 @@
 ## Citation
 
 ```bibtex
-@unpublished{
-  author={Sujan Perera and Pablo N. Mendes and Adarsh Alex 
-          and Amit P. Sheth and Krishnaprasad Thirunarayan},
-  title={{Implicit Entity Liking in Tweets}},
-  notes={Manuscript currently under review},
+@inproceedings{sujan2016iel,
+  title={Implicit Entity Liking in Tweets},
+  author={Perera, Sujan and Mendes, Pablo and Alex, Adarsh and Sheth, Amit and Thirunarayan, Krishnaprasad},
+  booktitle={Proceedings of the Extended Semantic Web Conference},
+  pages={115--120},
   year={2016},
-  url={https://github.com/sujanucsc/IEL-Twitter}
+  url={http://knoesis.org/?q=node/2644}
 }
 ```
