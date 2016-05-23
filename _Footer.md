@@ -10,6 +10,6 @@
 }
 ```
 
-Annotated movie dataset : ![](https://github.com/sujanucsc/IEL-Twitter/blob/master/data/movie_annotations.json)
+[Annotated Movie Dataset](https://github.com/sujanucsc/IEL-Twitter/blob/master/data/movie_annotations.json)
 
-Annotated book dataset : ![](https://github.com/sujanucsc/IEL-Twitter/blob/master/data/book_annotations.json)
+[Annotated Book Dataset](https://github.com/sujanucsc/IEL-Twitter/blob/master/data/book_annotations.json)
