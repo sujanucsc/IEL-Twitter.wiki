@@ -9,3 +9,7 @@
   url={http://knoesis.org/?q=node/2644}
 }
 ```
+
+Annotated movie dataset : ![](https://github.com/sujanucsc/IEL-Twitter/blob/master/data/movie_annotations.json)
+
+Annotated book dataset : ![](https://github.com/sujanucsc/IEL-Twitter/blob/master/data/book_annotations.json)
