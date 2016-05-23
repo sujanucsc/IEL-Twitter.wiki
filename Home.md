@@ -74,4 +74,6 @@ The contextual knowledge component of the entity model helped to increase the ac
 
 ## Evaluation Data
 
-The dataset created for this work will be published here soon.
+[Annotated Movie Dataset](https://github.com/sujanucsc/IEL-Twitter/blob/master/data/movie_annotations.json)
+
+[Annotated Book Dataset](https://github.com/sujanucsc/IEL-Twitter/blob/master/data/book_annotations.json)
